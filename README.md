@@ -1,10 +1,10 @@
 ResQWave
 
 Wi-Fi Sensing & Acoustic Firefighting Rescue Rover
-1. What your project is and how to use it
+1. What your project is and how to use it:
 ResQWave is an experimental search-and-rescue ground robot designed to explore technologies that could help first responders during fire emergencies.
 The project combines robotics, wireless sensing, and experimental acoustic research in a mobile platform.
-2. Why you made it
+2. Why you made it:
 During fire emergencies, smoke, heat, and structural obstacles can make it difficult for rescuers to locate people and assess dangerous environments.
 ResQWave explores alternative technologies that could provide additional information in these situations and help  save more lives.
 
@@ -29,8 +29,7 @@ The rover uses a tracked chassis designed to move across challenging environment
 2. Wi-Fi Human Detection
 The project investigates Wi-Fi Channel State Information (CSI) to analyze changes in wireless signals caused by human movement. The goal is to explore whether this technology could help detect people in low-visibility environments and potentially behind obstacles.
 3. Acoustic Fire Suppression
-ResQWave also explores the use of low-frequency sound waves to investigate their potential for suppressing small flames. This system remains in the research stage and has not been validated through real fire tests.
-
+ResQWave also explores the use of low-frequency sound waves to investigate their potential for suppressing small flames. This system remains only in the research stage for now :(
 How to Use:
 ResQWave is currently a development prototype and is not yet ready for operational use.
 Once the mobility system is completed, the rover will be controlled remotely while its sensing systems are progressively integrated and tested.
